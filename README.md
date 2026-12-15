@@ -1,69 +1,78 @@
-# NETFLIX CONTENT ANALYTICS
-### Interactive Business Intelligence Dashboard | Power BI
+# 🎬 NETFLIX CONTENT ANALYTICS
+### Power BI | Business Intelligence Dashboard
 
-<p align="center">
-  <img src="https://img.shields.io/badge/POWER%20BI-DASHBOARD-E50914?style=for-the-badge&logo=powerbi&logoColor=white" />
-  <img src="https://img.shields.io/badge/POWER%20QUERY-DATA%20CLEANING-1A1A1A?style=for-the-badge&logo=powerbi&logoColor=white" />
-  <img src="https://img.shields.io/badge/DAX-ANALYTICS-1A1A1A?style=for-the-badge&logo=microsoft&logoColor=white" />
-</p>
+![Power BI](https://img.shields.io/badge/POWER%20BI-DASHBOARD-E50914?style=for-the-badge&logo=powerbi&logoColor=white)
+![Power Query](https://img.shields.io/badge/POWER%20QUERY-DATA%20CLEANING-742774?style=for-the-badge&logo=powerbi&logoColor=white)
+![DAX](https://img.shields.io/badge/DAX-ANALYTICS-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
+![Status](https://img.shields.io/badge/PROJECT-COMPLETED-2EA44F?style=for-the-badge)
 
-<p align="center">
-  <strong>Turning Netflix data into meaningful business insights.</strong>
-</p>
+**Turning raw Netflix data into meaningful business insights through interactive data visualization.**
 
 ---
 
-## 01. PROJECT OVERVIEW
+## 📌 01. Project Overview
 
-The Netflix Content Analytics project is an interactive Business Intelligence solution developed using Microsoft Power BI.
+Netflix Content Analytics is an interactive Business Intelligence project developed using Microsoft Power BI.
 
-The project analyzes Netflix's movies and TV shows to identify patterns in content distribution, genre popularity, director contributions, country-wise availability, and content ratings.
+This project analyzes Netflix's movies and TV shows to understand content distribution, genre popularity, director contributions, country-wise availability, and content ratings.
 
-Using Power Query for data preparation and DAX for analytical calculations, raw dataset information is transformed into an interactive dashboard that makes complex data easier to understand.
+Using Power Query for data cleaning and DAX for analytical calculations, raw data is transformed into meaningful insights through an interactive dashboard.
 
-## 02. BUSINESS PROBLEM
+**Project Objective:** To explore Netflix's content library, identify important trends, and present business insights through data visualization.
+
+---
+
+## 🎯 02. Business Problem
 
 Netflix offers a large collection of movies and TV shows across different countries, genres, and content categories.
 
-Analyzing this extensive content library can help identify distribution patterns and understand the composition of its catalog.
+Analyzing this extensive content library can help understand its composition and identify important patterns.
 
 This project focuses on answering the following business questions:
 
-- What percentage of Netflix's content consists of Movies and TV Shows?
-- Which genres have the highest representation?
-- Who are the top 10 directors based on the number of titles?
-- Which countries have the highest number of titles?
-- How is content distributed across different age ratings?
-- How has the number of titles added to Netflix changed over time?
+- 🎥 What is the distribution of Movies and TV Shows?
+- 🎭 Which genres have the highest number of titles?
+- 🎬 Who are the top 10 directors based on title count?
+- 🌍 Which countries have the highest content representation?
+- 🔞 Which content ratings are most common?
+- 📈 How has the number of titles added to Netflix changed over time?
 
-**Objective:** Convert raw Netflix data into actionable insights through interactive data visualization.
+**Goal:** Convert raw Netflix data into meaningful business insights using Power BI.
 
-## 03. DATASET
+---
 
-| Dataset Attribute | Description |
-|---|---|
+## 📂 03. Dataset Information
+
+| Dataset Details | Description |
+|:---|:---|
 | Dataset Name | Netflix Movies and TV Shows |
-| Data Source | Kaggle |
+| Source | Kaggle |
 | Total Records | 8,807 |
 | Total Columns | 12 |
 | File Format | CSV |
 
-**Dataset:** [Netflix Movies and TV Shows – Kaggle](https://www.kaggle.com/datasets/shivamb/netflix-shows)
+🔗 **Dataset Link:** [Netflix Movies and TV Shows – Kaggle](https://www.kaggle.com/datasets/shivamb/netflix-shows)
 
-The dataset contains information about show IDs, content types, titles, directors, cast, countries, dates added, release years, ratings, durations, genres, and descriptions.
+**Dataset Columns:**
 
-## 04. TOOLS & TECHNOLOGIES
+Show ID, Type, Title, Director, Cast, Country, Date Added, Release Year, Rating, Duration, Listed In, and Description.
 
-| Technology | Application |
-|---|---|
-| Microsoft Power BI | Dashboard development and visualization |
-| Power Query | Data cleaning and transformation |
-| DAX | Measures and analytical calculations |
-| CSV Dataset | Source data |
+---
 
-## 05. DATA CLEANING & TRANSFORMATION
+## 🛠️ 04. Tools & Technologies
 
-Data preparation was performed using Power Query to improve data quality and ensure consistency.
+| Tool | Purpose |
+|:---|:---|
+| 📊 Microsoft Power BI | Dashboard development and visualization |
+| 🔄 Power Query | Data cleaning and transformation |
+| 📐 DAX | Measures and analytical calculations |
+| 📁 CSV | Source dataset |
+
+---
+
+## 🧹 05. Data Cleaning & Transformation
+
+Data cleaning and preparation were performed using Power Query.
 
 Key operations included:
 
@@ -74,94 +83,104 @@ Key operations included:
 - Corrected column data types.
 - Extracted Year and Month from the Date Added column.
 - Separated Duration into numerical values and units.
-- Prepared the cleaned dataset for analysis and reporting.
+- Prepared the cleaned dataset for analysis and visualization.
 
-## 06. ANALYSIS PERFORMED
+---
+
+## 📊 06. Analysis Performed
 
 | Analysis | Business Purpose |
-|---|---|
-| Content Distribution | Compare Movies and TV Shows |
-| Genre Analysis | Identify the most common genres |
-| Director Analysis | Find the top 10 directors by title count |
-| Country Analysis | Understand country-wise content distribution |
-| Rating Analysis | Examine content rating categories |
-| Content Growth | Analyze yearly additions to Netflix |
+|:---|:---|
+| 🎞️ Content Distribution | Compare Movies and TV Shows |
+| 🎭 Genre Analysis | Identify the most common genres |
+| 🎬 Director Analysis | Find the top 10 directors by title count |
+| 🌍 Country Analysis | Analyze country-wise content distribution |
+| 🔞 Rating Analysis | Understand content rating distribution |
+| 📈 Content Growth | Analyze yearly trends in titles added |
 
-## 07. KEY INSIGHTS GENERATED
+---
 
-The dashboard enables exploration of the following business insights:
+## 💡 07. Key Insights Generated
 
-**Content Distribution**
-- Understand the proportion of Movies and TV Shows in the Netflix catalog.
+The dashboard provides insights into different aspects of Netflix's content library.
 
-**Genre Performance**
-- Identify genres with the highest number of titles.
+**🎞️ Content Distribution**
+- Understand the proportion of Movies and TV Shows.
 
-**Director Analysis**
-- Discover directors with the largest number of titles on Netflix.
+**🎭 Genre Performance**
+- Identify the most frequently appearing genres.
 
-**Geographical Distribution**
-- Explore how Netflix content is distributed across countries.
+**🎬 Director Analysis**
+- Discover directors with the highest number of titles.
 
-**Rating Analysis**
-- Identify the most frequently occurring content rating categories.
+**🌍 Geographical Distribution**
+- Explore the distribution of Netflix content across countries.
 
-**Content Growth**
-- Understand historical trends in titles added to Netflix.
+**🔞 Rating Analysis**
+- Identify the most common content rating categories.
 
-*Note: Specific numerical findings can be added after validating the final dashboard results.*
+**📈 Content Growth**
+- Analyze historical trends in titles added to Netflix.
 
-## 08. DASHBOARD PREVIEW
+---
+
+## 🖥️ 08. Dashboard Preview
 
 <p align="center">
-  <img src="images/netflix_dashboard.png" alt="Netflix Content Analytics Power BI Dashboard" width="100%" />
+  <a href="https://github.com/anshanalytics/netflix-content-analysis/blob/main/Snapshot%20of%20the%20Dashboard.png">
+    <img src="https://raw.githubusercontent.com/anshanalytics/netflix-content-analysis/main/Snapshot%20of%20the%20Dashboard.png" alt="Netflix Content Analytics Power BI Dashboard" width="100%" />
+  </a>
 </p>
 
 <p align="center">
-  <sub>Netflix Content Analytics | Interactive Power BI Dashboard</sub>
+  <a href="https://github.com/anshanalytics/netflix-content-analysis/blob/main/Snapshot%20of%20the%20Dashboard.png">
+    <strong>🔍 View Full Dashboard Screenshot</strong>
+  </a>
 </p>
 
-## 09. DASHBOARD FEATURES
+---
 
-- Interactive content type filtering.
-- Release year, country, and genre slicers.
-- KPI cards for high-level metrics.
+## ⚡ 09. Dashboard Features
+
+- Interactive Content Type slicer.
+- Release Year filtering.
+- Country and Genre filtering.
+- KPI cards for key metrics.
 - Movie and TV Show distribution.
-- Top 10 director analysis.
+- Top 10 Directors analysis.
 - Genre-wise content analysis.
 - Country-wise content visualization.
-- Content rating distribution.
-- Netflix content addition trends.
+- Rating distribution.
+- Content addition trends.
 
-## 10. PROJECT STRUCTURE
+---
 
-```text
-NETFLIX-CONTENT-ANALYTICS/
-│
-├── images/
-│   └── netflix_dashboard.png
-│
-├── Netflix_Dashboard.pbix
-│
-├── netflix_titles.csv
-│
-└── README.md
-```
+## 📁 10. Project Repository
 
-## 11. AUTHOR
+**Repository:** [Netflix Content Analysis – GitHub](https://github.com/anshanalytics/netflix-content-analysis)
 
-**ANSH SHARMA**
+**Dashboard Screenshot:** [View PNG Image](https://github.com/anshanalytics/netflix-content-analysis/blob/main/Snapshot%20of%20the%20Dashboard.png)
 
-Aspiring Data Analyst
+---
 
-Power BI | SQL | Python | Excel
+## 👨‍💻 11. Author
 
-[GitHub Profile](https://github.com/anshanalytics)
+### Ansh Sharma
+
+**Aspiring Data Analyst**
+
+📊 Power BI | SQL | Python | Excel
+
+🐙 [GitHub Profile](https://github.com/anshanalytics)
 
 ---
 
 <p align="center">
-  <strong>DATA • ANALYSIS • INSIGHTS</strong>
-  <br/>
-  <sub>Built with Microsoft Power BI</sub>
+
+**DATA ANALYSIS • BUSINESS INTELLIGENCE • DATA VISUALIZATION**
+
+*Built with Microsoft Power BI.*
+
+⭐ If you find this project useful, consider giving this repository a star!
+
 </p>
