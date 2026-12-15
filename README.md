@@ -174,13 +174,3 @@ The dashboard provides insights into different aspects of Netflix's content libr
 🐙 [GitHub Profile](https://github.com/anshanalytics)
 
 ---
-
-<p align="center">
-
-**DATA ANALYSIS • BUSINESS INTELLIGENCE • DATA VISUALIZATION**
-
-*Built with Microsoft Power BI.*
-
-⭐ If you find this project useful, consider giving this repository a star!
-
-</p>
