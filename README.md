@@ -93,7 +93,7 @@ Key operations included:
 |:---|:---|
 | 🎞️ Content Distribution | Compare Movies and TV Shows |
 | 🎭 Genre Analysis | Identify the most common genres |
-| 🎬 Director Analysis | Find the top 10 directors by title count |
+| 🎬 Director Analysis | Find the top 5 directors by title count |
 | 🌍 Country Analysis | Analyze country-wise content distribution |
 | 🔞 Rating Analysis | Understand content rating distribution |
 | 📈 Content Growth | Analyze yearly trends in titles added |
