@@ -32,7 +32,7 @@ This project focuses on answering the following business questions:
 
 - 🎥 What is the distribution of Movies and TV Shows?
 - 🎭 Which genres have the highest number of titles?
-- 🎬 Who are the top 10 directors based on title count?
+- 🎬 Who are the top 5 directors based on title count?
 - 🌍 Which countries have the highest content representation?
 - 🔞 Which content ratings are most common?
 - 📈 How has the number of titles added to Netflix changed over time?
