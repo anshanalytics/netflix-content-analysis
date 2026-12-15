@@ -147,7 +147,7 @@ The dashboard provides insights into different aspects of Netflix's content libr
 - Country and Genre filtering.
 - KPI cards for key metrics.
 - Movie and TV Show distribution.
-- Top 10 Directors analysis.
+- Top 5 Directors analysis.
 - Genre-wise content analysis.
 - Country-wise content visualization.
 - Rating distribution.
